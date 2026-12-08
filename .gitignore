@@ -1,0 +1,31 @@
+# ---- 构建产物
+build/
+app/build/
+.gradle/
+.kotlin/
+captures/
+*.apk
+*.aab
+
+# ---- 本地配置（含 SDK 路径，不应进版本库）
+local.properties
+
+# ---- 大模型权重：不进入 git 历史，按 README 下载
+app/src/main/assets/kitten-nano-en-v0_1-fp16/model.fp16.onnx
+
+# ---- 签名材料：绝不能提交
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# ---- 收款码：个人财务信息
+# 公开源码版本不包含任何收款码、付款链接或二维码图片。
+# 原始微信收款码等同「一个永久、公开可付款的收款地址」，绝不能进版本库。
+qrcode/
+*.facetoface_collect_qrcode_*.png
+
+# ---- IDE
+.idea/
+*.iml
+.DS_Store

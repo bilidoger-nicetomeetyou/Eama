@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 11 及以下的自动备份规则（API 23~30 使用本文件，
+  API 31+ 改用 data_extraction_rules.xml）。
+
+  同样把本地 JSON 数据排除在备份之外，理由见 data_extraction_rules.xml。
+-->
+<full-backup-content>
+    <exclude domain="file" path="eama/" />
+</full-backup-content>

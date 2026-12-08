@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 字母 A -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,28 L75,74 L63,74 L58,59 L50,59 L45,74 L33,74 Z M54,45 L56.5,52 L51.5,52 Z" />
+    <!-- 对话气泡尾巴，呼应“情景对话” -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M57,72 L67,72 L57,83 Z" />
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12+ (API 31+) 的备份与设备迁移规则。
+
+  默认把收藏与偏好排除在云备份和换机迁移之外：
+  这些数据只保存在本机，卸载应用即清除，符合首页「数据不上传」的说明。
+
+  如果希望学习进度跟随账号同步，把 exclude 改成 include 即可，
+  但要清楚这意味着收藏内容会离开设备沙箱。
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="eama/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="eama/" />
+    </device-transfer>
+</data-extraction-rules>
